@@ -1,3 +1,5 @@
+<img align="left" width="64" height="64" src="https://i.imgur.com/2scDQI2.png">
+
 # Introduction
 The Target Framing Camera is designed to be the type of camera you'd use for 2.5D views, top-down games with multiple targets and similar needs. The camera will have a default position and will then try to fit in all of its targets within the camera frame while staying centered.
 
