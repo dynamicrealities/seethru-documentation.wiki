@@ -1,3 +1,5 @@
+<img align="left" width="64" height="64" src="https://i.imgur.com/cmZcWxS.png">
+
 # Introduction
 The Free Flying Camera is designed to be the type of camera you'd use for level editors, spectator views and similar needs. The camera can be controlled freely in 3D space and also limited to only work within a specific area as well.
 
